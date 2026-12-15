@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="title">
-<title id="title">Grove · Midwest oak · Growth 10 of 12</title>
+<title id="title">Grove · Midwest oak · Growth 11 of 12</title>
 <!-- Playback order by file suffix: 01 05 06 02 07 08 09 03 10 11 12 04.
 Common root (256,464). Append #decline to the SVG URL in browsers.
 For static renderers change decline display to inline and thriving display to none. -->
@@ -127,8 +127,8 @@ For static renderers change decline display to inline and thriving display to no
 </g>
 </defs>
 <g id="decline" display="none">
-<ellipse cx="256" cy="465" rx="137" ry="9" fill="#48331c" opacity=".14"/>
-<g transform="translate(256 464) scale(0.875) translate(-256 -464)">
+<ellipse cx="256" cy="465" rx="149" ry="9" fill="#48331c" opacity=".14"/>
+<g transform="translate(256 464) scale(0.9375) translate(-256 -464)">
 <g transform="translate(132.16 301.2) rotate(-9) scale(0.743 0.796)">
 <use xlink:href="#shade1"/>
 </g>
@@ -160,10 +160,10 @@ For static renderers change decline display to inline and thriving display to no
 <g transform="translate(235.84 111.4) rotate(6) scale(0.605 0.628)">
 <use xlink:href="#bough21"/>
 </g>
-<g transform="translate(73.6 236.88) rotate(-6) scale(0.197 0.265)">
+<g transform="translate(73.6 243.72) rotate(-6) scale(0.296 0.398)">
 <use xlink:href="#bough21"/>
 </g>
-<g transform="translate(254.08 140.32) rotate(3) scale(0.206 0.195)">
+<g transform="translate(254.08 145.36) rotate(3) scale(0.309 0.293)">
 <use xlink:href="#bough21"/>
 </g>
 <use xlink:href="#spray1" transform="translate(102 275) rotate(-126) scale(0.58)"/>
@@ -180,8 +180,8 @@ For static renderers change decline display to inline and thriving display to no
 </g>
 </g>
 <g id="thriving" display="inline">
-<ellipse cx="256" cy="465" rx="137" ry="9" fill="#48331c" opacity=".14"/>
-<g transform="translate(256 464) scale(0.875) translate(-256 -464)">
+<ellipse cx="256" cy="465" rx="149" ry="9" fill="#48331c" opacity=".14"/>
+<g transform="translate(256 464) scale(0.9375) translate(-256 -464)">
 <g transform="translate(127 243) rotate(-9) scale(1.350 1.188)">
 <use xlink:href="#shade0"/>
 </g>
@@ -246,19 +246,19 @@ For static renderers change decline display to inline and thriving display to no
 <g transform="translate(235 79) rotate(6) scale(1.100 0.938)">
 <use xlink:href="#bough20"/>
 </g>
-<g transform="translate(66 210) rotate(-6) scale(0.358 0.396)">
+<g transform="translate(66 210) rotate(-6) scale(0.537 0.594)">
 <use xlink:href="#bough20"/>
 </g>
-<g transform="translate(441 203) rotate(1) scale(0.392 0.469)">
+<g transform="translate(441 203) rotate(1) scale(0.588 0.703)">
 <use xlink:href="#bough20"/>
 </g>
-<g transform="translate(206 184) rotate(8) scale(0.358 0.385)">
+<g transform="translate(206 184) rotate(8) scale(0.537 0.578)">
 <use xlink:href="#bough20"/>
 </g>
-<g transform="translate(319 164) rotate(-4) scale(0.342 0.333)">
+<g transform="translate(319 164) rotate(-4) scale(0.512 0.500)">
 <use xlink:href="#bough20"/>
 </g>
-<g transform="translate(254 127) rotate(3) scale(0.375 0.292)">
+<g transform="translate(254 127) rotate(3) scale(0.562 0.438)">
 <use xlink:href="#bough20"/>
 </g>
 <use xlink:href="#spray0" transform="translate(75 211) rotate(-68) scale(0.65)"/>
@@ -272,12 +272,12 @@ For static renderers change decline display to inline and thriving display to no
 <use xlink:href="#spray0" transform="translate(235 183) rotate(-69) scale(0.52)"/>
 <use xlink:href="#spray0" transform="translate(321 218) rotate(64) scale(0.61)"/>
 <use xlink:href="#spray0" transform="translate(410 239) rotate(106) scale(0.57)"/>
-<use xlink:href="#nut" transform="translate(83 267) rotate(23) scale(0.245)"/>
-<use xlink:href="#nut" transform="translate(103 260) rotate(-29) scale(0.245)"/>
-<use xlink:href="#nut" transform="translate(211 239) rotate(18) scale(0.245)"/>
-<use xlink:href="#nut" transform="translate(373 236) rotate(-12) scale(0.245)"/>
-<use xlink:href="#nut" transform="translate(419 267) rotate(-19) scale(0.245)"/>
-<use xlink:href="#nut" transform="translate(296 184) rotate(23) scale(0.245)"/>
+<use xlink:href="#nut" transform="translate(83 267) rotate(23) scale(0.3675)"/>
+<use xlink:href="#nut" transform="translate(103 260) rotate(-29) scale(0.3675)"/>
+<use xlink:href="#nut" transform="translate(211 239) rotate(18) scale(0.3675)"/>
+<use xlink:href="#nut" transform="translate(373 236) rotate(-12) scale(0.3675)"/>
+<use xlink:href="#nut" transform="translate(419 267) rotate(-19) scale(0.3675)"/>
+<use xlink:href="#nut" transform="translate(296 184) rotate(23) scale(0.3675)"/>
 </g>
 </g>
 </svg>

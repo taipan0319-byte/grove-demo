@@ -51,6 +51,8 @@ logged decision requires new information, not a new session.
   (minimum display size in forest view), not an asset problem.
 - **2026-12-14** — This structure adopted: Ryan leads, Claude integrates,
   Astra builds independently on experimental branches, mutual review.
+- **2026-12-14** — 12-state sequence (06e1f94) approved. Files renamed to
+  playback order by Claude; filename order is now growth order.
 
 ## Current workstreams
 

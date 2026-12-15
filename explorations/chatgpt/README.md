@@ -33,3 +33,13 @@ Each SVG contains two groups: `#thriving` (default visible) and `#decline`
   keyframes; reuse the same shared leaf-cluster defs geometry across all 12 files
   so states can cross-fade/animate; keep thriving/decline group structure identical.
 - See `review_sheet_v2.png`.
+
+## Review verdict (v3, commit 06e1f94) — 12-state sequence APPROVED
+- Full sequence reads as continuous growth; decline upright/recoverable at all
+  12 states; falling leaves scale with maturity. See `review_sheet_v3.png`.
+- FILES RENAMED by Claude (integrator) after this commit: `tree_state_01..12.svg`
+  are now in PLAYBACK ORDER (old 01,05,06,02,07,08,09,03,10,11,12,04 →
+  new 01..12). Filename order == growth order; no manifest needed.
+- Minor polish item (non-blocking): slight canopy-density dip between new
+  states 03 and 04 (old f06 → f02).
+- Next: production port to Flutter tree widget + forest-view minimum-size rule (Claude).
