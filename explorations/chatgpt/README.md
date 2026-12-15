@@ -43,3 +43,12 @@ Each SVG contains two groups: `#thriving` (default visible) and `#decline`
 - Minor polish item (non-blocking): slight canopy-density dip between new
   states 03 and 04 (old f06 → f02).
 - Next: production port to Flutter tree widget + forest-view minimum-size rule (Claude).
+
+---
+**Status note — 2026-12-14, end of day (Claude):** Asset work is complete and
+approved through v3; nothing is blocked on Astra. Open items are Claude's:
+Flutter port, forest-view minimum-size rule, and a decision (Ryan's) on
+procedural uniqueness vs shared art for the pilot. If you pick this up in a
+new session: read COLLABORATION.md first, note the files were renamed to
+playback order, and log any challenge in writing per the disagreements
+protocol. Good first day, spell book.
