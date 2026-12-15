@@ -1,0 +1,24 @@
+# Tree concept explorations — ChatGPT submission v1
+
+External design concepts for the Grove oak visualization. NOT production assets.
+Submitted 2026-12-14 via ChatGPT (Option A: SVG keyframes); committed by Claude for review.
+
+## Contents
+- `tree_state_01.svg` – Seedling
+- `tree_state_02.svg` – Sapling
+- `tree_state_03.svg` – Mature
+- `tree_state_04.svg` – Full canopy
+- `review_sheet_v1.png` – render grid: 256/80/24px, thriving vs declining
+
+Each SVG contains two groups: `#thriving` (default visible) and `#decline`
+(hidden; toggle via `#decline` URL fragment in a browser, or swap the
+`display` attributes for static renderers). No scripts; valid standalone XML.
+
+## Review verdict (v1) — direction approved, revisions requested before states 5–12
+1. Bridge the style break between states 2 and 3 (botanical leaves vs blob canopy).
+2. States 1–2 need a stronger minimum footprint at 24px forest scale
+   (a launch-day forest is all states 1–2).
+3. Declining seedling reads as dead; decline must look recoverable —
+   wilted but upright at every state.
+4. Technical: refactor repeated leaf clusters into <defs>/<use>
+   (states 3–4 are 111–151KB of duplicated paths).
