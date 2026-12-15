@@ -22,3 +22,14 @@ Each SVG contains two groups: `#thriving` (default visible) and `#decline`
    wilted but upright at every state.
 4. Technical: refactor repeated leaf clusters into <defs>/<use>
    (states 3–4 are 111–151KB of duplicated paths).
+
+## Review verdict (v2, commit 53e46c8) — CLEARED for states 5–12
+- Fixed: style bridge between states 2–3 (leaf silhouettes now carry into canopies);
+  declining seedling upright/recoverable; defs/use refactor (~85% size reduction).
+- Remaining: states 1–2 legibility at 24px — resolved at the APP LAYER, not in assets:
+  forest view must enforce a minimum display size (young trees never render below
+  ~40% of a mature tree's footprint). Do not further distort assets for this.
+- Requirements for states 5–12: interpolate smoothly between the four approved
+  keyframes; reuse the same shared leaf-cluster defs geometry across all 12 files
+  so states can cross-fade/animate; keep thriving/decline group structure identical.
+- See `review_sheet_v2.png`.
